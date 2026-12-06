@@ -16,7 +16,7 @@ End the program
 ## Program:
 <img width="1283" height="792" alt="Screenshot 2026-12-06 163037" src="https://github.com/user-attachments/assets/33fc2140-c756-4864-831e-3f35065c003b" />
 
-## Output:
+## Output: 
 <img width="1243" height="165" alt="Screenshot 2026-12-06 163054" src="https://github.com/user-attachments/assets/10823c8c-1758-46db-b502-20821528c00d" />
 
 ## Result: 
